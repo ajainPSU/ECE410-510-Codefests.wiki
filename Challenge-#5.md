@@ -46,6 +46,8 @@ Figure 5: Snakeviz profiling visualization of RPNExample.py
 Figure 6 below showcases the output of the Matrix Multiplication example script.
 ![Fig6](https://github.com/user-attachments/assets/6a78869a-f20a-4990-acbb-eaa2afcbfd36)
 
+Figure 6: Output of Matrix script.
+
 ![Fig7a](https://github.com/user-attachments/assets/8cba4ba0-8c3b-43c1-bf80-39cd9f32bbc8)
 ![Fig7b](https://github.com/user-attachments/assets/d3e04c5b-7094-4bb4-b0cc-d0f6310d097a)
 
