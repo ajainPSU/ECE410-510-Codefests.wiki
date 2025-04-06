@@ -67,3 +67,8 @@ Figure 9: Execution/Resource usage analysis with algorithmic and dependency anal
 ![MatrixSnakeviz3](https://github.com/user-attachments/assets/c9c957d3-e1c8-408e-a85d-20d6406da57f)
 
 Figure 10: Snakeviz visualization of dependencies of the Matrix Multiplication script.
+
+## Quicksort
+The Quicksort script goes through three sections. First, it does a functional implementation by utilizing the quicksort algorithm. Then it will partition the array it quicksort for an in-place quicksort, and lastly will sort an array in-place utilizing the quicksort algorithm.
+
+![Fig11](https://github.com/user-attachments/assets/322338b7-d505-45dd-9ce5-a625b496ce7e)
