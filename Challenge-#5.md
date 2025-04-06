@@ -28,4 +28,17 @@ Figure 3 shows the instruction count of RPNExample.py.
 
 Figure 3: Instruction count of RPNExample.py's disassembly.
 
+![Fig4a](https://github.com/user-attachments/assets/be4f89b6-42bc-4f67-901e-e1f5b0a864d7)
+![Fig4b](https://github.com/user-attachments/assets/b1de214e-e022-43cb-9035-4c5059e27311)
+
+Figure 4: Profiling & Analysis of algorithms and data dependencies.
+
+Figure 4 above shows the profiling and analysis of the RPNExample.py script, while Figure 5 below shows the snakeviz visualization of the profiling.
+
+![RPNSnakeviz1](https://github.com/user-attachments/assets/fd4693c5-483d-4b0b-b4dd-89a864b80c96)
+![RPNSnakeviz2](https://github.com/user-attachments/assets/e7ec2412-9481-4cb6-8038-3425633aef06)
+![RPNSnakeviz3](https://github.com/user-attachments/assets/76c81714-f169-44fd-b8ee-3d0c9e059805)
+
+Figure 5: Snakeviz profiling visualization of RPNExample.py
+
  
