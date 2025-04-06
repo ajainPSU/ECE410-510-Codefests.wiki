@@ -8,7 +8,6 @@ The following workloads I tested/examined are:
 3. A Quicksort script.
 
 ## Reverse Polish Notation Calculator
-
 The first script I tested was a Reverse Polish Notation (RPN) calculator. Unlike how one would assume calculators would work, a RPN calculator allows someone to enter the parameters first than the operator, essentially calculations are listed as "3 4 +" which would be "3 + 7" traditionally. In my RPN Calculator Example, shown as RPNExample.py in the Challenge #5 folder, it has a list of expressions that it will calculate and print, as shown in Figure 1 below.
 
 ![Fig1](https://github.com/user-attachments/assets/df78bca3-ddf8-4e6f-83ac-a08e6319b85e)
@@ -42,6 +41,7 @@ Figure 4 above shows the profiling and analysis of the RPNExample.py script, whi
 Figure 5: Snakeviz profiling visualization of RPNExample.py
 
  ## Matrix Multiplication
+The Matrix Multiplication script is designed similarly to the RPN Calculator script in which several prebuilt examples are calculated and displayed.
 
 Figure 6 below showcases the output of the Matrix Multiplication example script.
 ![Fig6](https://github.com/user-attachments/assets/6a78869a-f20a-4990-acbb-eaa2afcbfd36)
@@ -51,3 +51,19 @@ Figure 6: Output of Matrix script.
 ![Fig7a](https://github.com/user-attachments/assets/8cba4ba0-8c3b-43c1-bf80-39cd9f32bbc8)
 ![Fig7b](https://github.com/user-attachments/assets/d3e04c5b-7094-4bb4-b0cc-d0f6310d097a)
 
+Figure 7: Disassembly of Python bytecode of Matrix Multiplication script.
+
+![Fig8](https://github.com/user-attachments/assets/cb6199ef-27cd-458d-b0ef-75397e319a8f)
+
+Figure 8: Instruction count for the disassembly of the Matrix Multiplication script.
+
+![Fig9a](https://github.com/user-attachments/assets/01c5e825-fa0b-426c-afd8-068757a55f1b)
+![Fig9b](https://github.com/user-attachments/assets/ffb16b81-8492-4a0b-a8d1-8c6ddd49de2d)
+
+Figure 9: Execution/Resource usage analysis with algorithmic and dependency analysis for potential parallelism of the Matrix Multiplication Script.
+
+![MatrixSnakeviz1](https://github.com/user-attachments/assets/588dd875-d9ef-409f-9426-a88c4c403d45)
+![MatrixSnakeviz2](https://github.com/user-attachments/assets/82f81d72-b795-49ce-8e7d-acd646d24dc2)
+![MatrixSnakeviz3](https://github.com/user-attachments/assets/c9c957d3-e1c8-408e-a85d-20d6406da57f)
+
+Figure 10: Snakeviz visualization of dependencies of the Matrix Multiplication script.
