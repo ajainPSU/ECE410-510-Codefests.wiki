@@ -72,3 +72,28 @@ Figure 10: Snakeviz visualization of dependencies of the Matrix Multiplication s
 The Quicksort script goes through three sections. First, it does a functional implementation by utilizing the quicksort algorithm. Then it will partition the array it quicksort for an in-place quicksort, and lastly will sort an array in-place utilizing the quicksort algorithm.
 
 ![Fig11](https://github.com/user-attachments/assets/322338b7-d505-45dd-9ce5-a625b496ce7e)
+
+Figure 11: Output of the Quicksort example program.
+
+![Fig12A](https://github.com/user-attachments/assets/436ba6ce-0c59-4c38-acc2-8d97f4a5fa7c)
+![Fig12B](https://github.com/user-attachments/assets/b71a512e-ce59-4eaf-80c4-27c943ce5f67)
+![Fig12C](https://github.com/user-attachments/assets/b13bede5-2f77-461a-842d-3a4b30bddd69)
+
+Figure 12: Disassembly of Python Bytecode for the Quicksort program.
+
+![Fig13](https://github.com/user-attachments/assets/92b3e8ad-dca2-45bd-9e16-f52dfad727f0)
+
+Figure 13: Instruction count total for the disassembly of the Quicksort bytecode.
+
+![Fig14](https://github.com/user-attachments/assets/1a282e0e-a5e2-43e1-941f-a712ce8525a2)
+
+Figure 14: Command Terminal analysis of algorithms and dependencies of the Quicksort example.
+
+![QSSnakeviz1](https://github.com/user-attachments/assets/1f679348-491c-4102-aabf-8dc4545543e5)
+![QSSnakeviz2](https://github.com/user-attachments/assets/cf868ff0-7fb0-41ba-b4df-e7d6ad984a70)
+![QSSnakeviz3](https://github.com/user-attachments/assets/d55e36c4-ec1d-4604-94cc-2b76a2068354)
+
+Figure 15: Snakeviz visualization of profiling for the Quicksort.
+
+## Analysis
+
