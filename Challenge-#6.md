@@ -15,6 +15,10 @@ In which it's an algorithm under the supervised learning category for binary rel
 Lastly I acknowledge the use of LLM's for this, specifically Co-Pilot as it assisted with developing and explaining the neuron.
 
 ## Initial Perceptron
+The initial task is to develop a perceptron that has two inputs with the sigmoid activation function. Since I was lost on where to start or how lengthy such a script would be in python, I asked my LLM (Github Copilot) to show me an example in which I used as a start point. Figure 1 below shows my inquiry and result. Note that I didn't test the perceptron itself, but rather used it to see how it was built into when training for NAND and XOR.
+
+![Fig111](https://github.com/user-attachments/assets/5182a97a-0c6a-48d3-a5ab-ad0974605f2d)
+Figure 1: Inquiry & Result from LLM on a Simple Perceptron.
 
 ## Perceptron - NAND
 
