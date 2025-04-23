@@ -21,8 +21,30 @@ The initial task is to develop a perceptron that has two inputs with the sigmoid
 Figure 1: Inquiry & Result from LLM on a Simple Perceptron.
 
 ## Perceptron - NAND
+Moving from the initial Perceptron, which is recorded as the file Perceptron.py in the Challenge #6 folder, the next step was to train this simple neuron to recognize the NAND function. Figure 2 below shows a simple two-input NAND function's truth table.
+
+<img width="200" alt="nand-table" src="https://github.com/user-attachments/assets/eb9ca1ec-5cad-4f22-9156-dd214a907cb8" />
+
+Figure 2: NAND Truth Table
+
+In order to expedite the challenge's progress, additional "vibe coding" was used where the LLM was inquired to adjust the initial perceptron code's to be able to train the NAND gate. Figure 3 below shows the inquiry and the resulting software it responded with.
+
+![Fig222a](https://github.com/user-attachments/assets/8b35ce1e-8e9f-4125-945f-1ec0392abd4c)
+![Fig222b](https://github.com/user-attachments/assets/98bda56b-84d6-44c0-80c3-40120d1fa3d1)
+Figure 3: LLM Inquiry and resulting software to train perceptron for NAND function.
+
+The file that has the python script for the NAND training is listed as Perceptron-NAND.py in the Challenge 6 folder. After incorporating the LLM's insights into the base perceptron, the script was run and trained, in which Figure 4 and 5 show the results in the command terminal of the end results -- a successful training, and the training error over the epochs, in which over time as the epochs increased, the error decreased. 
+
+![nandresult1](https://github.com/user-attachments/assets/1a28d021-8a2e-43b9-bbc6-c58e679b292c)
+
+Figure 4: Console output of the Perceptron-NAND training, confirming it realized the NAND function.
+
+![nandresult2](https://github.com/user-attachments/assets/c14e6287-e6b1-4f3a-9f40-457417cf4f41)
+
+Figure 5: Graphical representation of the neuron conducting less error as it was trained to realize the NAND function.
 
 ## Perceptron - XOR
+
 
 ## Learning Takeaways
 
