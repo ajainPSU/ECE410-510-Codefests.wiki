@@ -44,9 +44,33 @@ Figure 4: Console output of the Perceptron-NAND training, confirming it realized
 Figure 5: Graphical representation of the neuron conducting less error as it was trained to realize the NAND function.
 
 ## Perceptron - XOR
+The other function that the Perceptron was to be trained and realized is XOR, however before I actually did XOR separately, I tried and failed to incorporate the perceptron to train and learn both NAND and XOR at the same time, which the file for that is labeled Perceptron3.py in the folder -- see Learning Takeaways for more. Below is Figure 6, the XOR truth table.
 
+![xor-gate-truth-table (1)](https://github.com/user-attachments/assets/604951ff-ddad-4de5-a1f7-aafa5802da86)
+
+Figure 6: XOR truth table.
+
+Figure 7 shows the inquiry made to the LLM for just the XOR training, which resulted in the file Perceptron-XOR.py. Figure 8 shows the final result in the console with the perceptron realizing the XOR function, and Figure 9 shows the training error decreasing over time via the amount of epochs, which was increased to 50k due to it requiring more to properly realize. Additionally, XOR cannot be realized without the perceptron being a multi-layered perceptron, since XOR itself is a non-linear function.
+
+![7aa](https://github.com/user-attachments/assets/2caec8c6-3cff-4465-97ee-a45db7755507)
+
+![7ab](https://github.com/user-attachments/assets/113ca295-4a4e-4484-a7a3-53fb15bcbcf2)
+
+![7ac](https://github.com/user-attachments/assets/400bec1d-8fca-49eb-810e-33513a14c4f1)
+
+Figure 7: LLM Inquiry & Software result for the Perceptron to be trained and realize XOR.
+
+![xor-1](https://github.com/user-attachments/assets/38427ebe-06d7-490c-b55c-c1bf4f9cdf28)
+
+Figure 8: Console results showing the perceptron correctly trained to realize the XOR function.
+
+![xor-2](https://github.com/user-attachments/assets/d717aa24-f8b2-4933-b967-c7f875ec95bc)
+
+Figure 9: Graph of errors decreasing over epochs as the perceptron learns XOR.
 
 ## Learning Takeaways
+
+
 
 ## References
 * https://machinelearningmastery.com/a-gentle-introduction-to-sigmoid-function/
