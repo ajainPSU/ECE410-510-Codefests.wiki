@@ -69,8 +69,30 @@ Figure 8: Console results showing the perceptron correctly trained to realize th
 Figure 9: Graph of errors decreasing over epochs as the perceptron learns XOR.
 
 ## Learning Takeaways
+The main takeaway I learned from this, was that the perceptron was only able to really to learn one function at a time. Before I got the XOR function to work, I tried having it learn and realize both NAND and XOR at the same time. This didn't work since by doing that, when the perceptron was trying to learn, it couldn't properly shift the weights, thus overriding them when switching functions to be trained. In addition, the weights would be optimized for one function, but not the other. This combined neuron training script is in the folder as Perceptron3.py. Figure 10 shows the LLM Inquiry made to attempt to combine the learning, Figure 11 shows the console output, Figure 12 shows the error over 10k epochs, and Figure 13 shows the error over 20k epochs.
+
+![10a](https://github.com/user-attachments/assets/18e69bd2-def8-48b2-a3cb-f6806d8a6cb2)
+
+![10b](https://github.com/user-attachments/assets/acf01359-4d40-46cd-aec9-e580537883a3)
+
+![`0x](https://github.com/user-attachments/assets/ecff4482-f40d-46e9-850e-a60493190677)
 
 
+![10d](https://github.com/user-attachments/assets/a1d32572-6114-4a79-83fd-3c40ff2d5ed6)
+
+Figure 10: LLM Inquiry for a Perceptron to train both NAND and XOR at the same time.
+
+![combined](https://github.com/user-attachments/assets/a3a9084e-2fda-4d11-bc57-59c79cfa258f)
+
+Figure 11: Console terminal output of the Perceptron attempting to learn both NAND & XOR at the same time.
+
+![10k](https://github.com/user-attachments/assets/c9351f31-2ff5-4eeb-bdfe-8b51156a8fd5)
+
+Figure 12: Training error over 10k epochs as the Perceptron attempts to learn both NAND & XOR at the same time.
+
+![20k](https://github.com/user-attachments/assets/1d60caca-9e69-45f6-8e0d-0ef0c1577207)
+
+Figure 13: Training error over 20k epochs as the Perceptron attempts to learn both NAND & XOR at the same time.
 
 ## References
 * https://machinelearningmastery.com/a-gentle-introduction-to-sigmoid-function/
