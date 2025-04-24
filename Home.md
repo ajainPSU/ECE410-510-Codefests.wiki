@@ -4,4 +4,6 @@ Listed below are links to specific pages.
 
 Challenge #5: https://github.com/ajainPSU/ECE410-510-Codefests/wiki/Challenge-%235
 
-Challenge #6:
+Challenge #6: https://github.com/ajainPSU/ECE410-510-Codefests/wiki/Challenge-%236
+
+Challenge #9: 
