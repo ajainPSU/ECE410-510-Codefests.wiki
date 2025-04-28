@@ -86,6 +86,11 @@ However there are current limitations with the software:
 * Grid extraction assumes clear finder patterns; robustness to extreme image degradation is not yet implemented.
 * Hardware acceleration has not yet been applied; the trace data and profiling hooks are preparatory steps for future optimization.
 
+In operation the software is designed to work as follows:
+First, the system loads a grayscale version of the input image and applies an adaptive thresholding operation to produce a clean binary (black and white) representation of the QR code. It then detects the three primary finder patterns by labeling connected components and calculating their centers of mass, ensuring correct localization even if the image is slightly distorted. Using these finder patterns, the system computes a full perspective transformation (homography) to rectify any skew and accurately extract a square QR grid corresponding to the specified QR version.
+
+Once the grid is extracted, the system reads and reconstructs the raw codewords by traversing the modules in the appropriate pattern. It applies Reed-Solomon error correction to the extracted codewords to repair any corrupted data. The system then identifies the encoding mode of the payload (such as byte mode) and properly decodes the message based on QR specification standards. 
+
 ## Profiling
 
 ## Memory Usage
