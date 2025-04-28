@@ -46,6 +46,45 @@ Building upon this baseline, the project will progressively extend, modularize, 
 Lastly I would like to make an acknowledgement to the tools used, particularly the LLMs specifically to ChatGPT 4.0 to help with an initial framework and design for the software and Github Co-Pilot for support in debugging.
 
 ## Initial Software
+The initial software framework was developed as an extension to the baseline QR code recognizer provided in the course repository. Building upon the foundational capabilities, this version introduces critical enhancements aimed at extending functionality, improving accuracy, and preparing the codebase for future hardware-accelerated optimization. This file can be found in the Challenge #9 folder and designated as "IB.py"
+
+Compared to the original implementation, the following major additions and improvements have been made:
+
+* Reed-Solomon Error Correction Support
+A complete Reed-Solomon decoder was implemented, based on GF(256) arithmetic. The decoder calculates syndromes, detects errors, and attempts to correct erroneous codewords, significantly improving the reliability of decoded data even in the presence of minor image distortions or noise. This prepares the project for full QR code standard compliance, which requires error correction.
+
+* Real Perspective Transformation
+A perspective correction module was developed using explicit homography matrix computation and warping. This replaces the simplified transformations from the original framework, allowing the system to properly handle skewed or rotated QR codes. This significantly enhances the robustness of grid extraction under non-ideal image conditions.
+
+* Support for Higher QR Versions
+The extraction logic was rewritten to generalize for higher QR code versions (beyond just Version 1). The grid sampling now dynamically adapts based on the specified version number, paving the way for decoding larger QR codes with more embedded data.
+
+* Hardware-Oriented Preparation
+Throughout the code, trace points were embedded to log dataflow events (self.trace(label, data)) whenever key operations occur. This explicit trace infrastructure prepares the codebase for profiling, memory analysis, and eventual hardware/software partitioning. It enables tracking internal states and computational steps, facilitating later acceleration decisions and dataflow graph generation.
+
+### Main Components of the Code include: 
+* GF256 Class
+Implements Galois Field arithmetic necessary for Reed-Solomon operations, including efficient multiplication and division.
+
+* ReedSolomonDecoder Class
+Implements syndrome calculation, error detection, and error correction for codewords using GF(256) math.
+
+* PerspectiveTransformer Class
+Provides methods for computing the homography matrix and warping an input image to correct for perspective distortions.
+
+* QRCodeRecognizer Class
+Manages the full recognition pipeline, including:
+
+* Image loading and thresholding
+* Finder pattern detection
+* Grid extraction with perspective correction
+* Codeword extraction and error correction
+* Payload decoding based on QR encoding modes
+
+However there are current limitations with the software:
+* Payload decoding is fully implemented only for byte mode; other QR modes (numeric, alphanumeric, kanji) are placeholders for future expansion.
+* Grid extraction assumes clear finder patterns; robustness to extreme image degradation is not yet implemented.
+* Hardware acceleration has not yet been applied; the trace data and profiling hooks are preparatory steps for future optimization.
 
 ## Profiling
 
