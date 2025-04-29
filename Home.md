@@ -8,6 +8,6 @@ Challenge #6: https://github.com/ajainPSU/ECE410-510-Codefests/wiki/Challenge-%2
 
 Challenge #9: https://github.com/ajainPSU/ECE410-510-Codefests/wiki/Challenge-%239
 
-Challenge #12:
+Challenge #12: https://github.com/ajainPSU/ECE410-510-Codefests/wiki/Challenge-%2312
 
 Challenge #15:
