@@ -193,7 +193,7 @@ The homography matrix calculation and pixel warping stages are also prime accele
 Overall, a mixed architecture of custom hardware accelerators (for math-intensive and matrix-heavy stages) combined with software-manageable FSMs (for decision-based logic) provides the best balance for early prototyping, performance scaling, and future high-level synthesis (HLS) or RTL generation.
 
 ## LLM Inquiries & Results
-Attached below is my inquiries to ChatGPT-4o in order to make the initial algorithm. See the file "initial.py" for the direct software it developed.
+Attached below is my inquiries to ChatGPT-4o in order to make the initial algorithm. See the file "LLMC9-result.py" for the direct software it developed.
 
 ![Q9-1a](https://github.com/user-attachments/assets/38b81647-85cb-4e67-850f-3ee7e304e3c8)
 ![Q9-1b](https://github.com/user-attachments/assets/577e5d02-a6ea-4226-8e9a-56d9a680bb45)
