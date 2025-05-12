@@ -1,1 +1,11 @@
-Hi, this is a temporary placeholder.
+# Overview
+
+## Verilog Design
+
+### Hardware Module
+
+### Testbench
+
+## Results
+
+## LLM Inquiries & Problems
