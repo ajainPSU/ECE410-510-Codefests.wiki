@@ -191,3 +191,21 @@ Based on profiling and memory analysis of the QR code analyzer, several key hard
 The homography matrix calculation and pixel warping stages are also prime acceleration targets. Both involve dense per-pixel computations over large grids and benefit from systolic matrix engines or 2D coordinate remappers with interpolation. Implementing line-buffered pipelines, loop unrolling, and fixed-point approximations will significantly reduce both latency and hardware resource demands. Static structures like the GF(256) tables (~71.7 MiB) should be moved into immutable ROM blocks or LUT arrays to minimize dynamic memory use. Control-heavy tasks, such as finder pattern detection and payload decoding, are best initially managed with software-driven finite-state machines (FSMs) or microcoded control blocks, offering flexibility without committing excessive silicon area prematurely.
 
 Overall, a mixed architecture of custom hardware accelerators (for math-intensive and matrix-heavy stages) combined with software-manageable FSMs (for decision-based logic) provides the best balance for early prototyping, performance scaling, and future high-level synthesis (HLS) or RTL generation.
+
+## LLM Inquiries & Results
+Attached below is my inquiries to ChatGPT-4o in order to make the initial algorithm. See the file "initial.py" for the direct software it developed.
+
+![Q9-1a](https://github.com/user-attachments/assets/38b81647-85cb-4e67-850f-3ee7e304e3c8)
+![Q9-1b](https://github.com/user-attachments/assets/577e5d02-a6ea-4226-8e9a-56d9a680bb45)
+![Q9-1c-result](https://github.com/user-attachments/assets/a4c562f7-8a28-4dfd-84ed-620f50590a8a)
+
+Figure 4: ChatGPT inquiry for analyzing initial code and suggested improvements for accelerated.
+
+![Q9-2](https://github.com/user-attachments/assets/dbfdd499-db3b-48bb-adb8-60dc119e261a)
+
+Figure 5: Inquiry to ChatGPT for implementing said improvements to the algorithm.
+
+Some things that didn't end up working out is that some of the profiling tools (graphviz/pycall) never worked via installation, as its subdependecies never installed. Also the LLM decided to gut parts of the original software, removing the other mode addressing types for QR codes, zigzag pattern recognition, format information extraction, no mask pattern application, no alignment, and some bit-level operations.
+
+
+
