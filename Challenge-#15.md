@@ -46,3 +46,56 @@ Figure 1: Output of qr_hw_accelerators.v with qr_hw_accelerators_tb.v
 Upon execution of the testbench, both modules were successfully instantiated and the computed warp coordinates (x: 2560 y: 5120) are consistent with expected values thus confirming their operation. And following that all seven codewords were outputted correctly.
 
 ## LLM Inquiries & Problems
+Attached in the Challenge #15 folder is a subfolder called "Inquiries" which show the results that GPT-4o gave on certain prompts. One of the main issues with utilizing the LLM to support Verilog development was that it took several prompts to get it to where I wanted it to give me an output, which was mainly debugging as it only did several small iterations. As well as a prompt or two to fix the syntax errors.
+
+![C-15-inquiry1](https://github.com/user-attachments/assets/e561ba6c-8ebc-493e-9981-6f28ae78e9ff)
+
+Figure 2: First inquiry to Chat GPT-4o on the Verilog. See C15-Result1.v
+
+![C-15-inquiry2-tb-from-upload](https://github.com/user-attachments/assets/2e6a89d8-a70a-4bb2-868e-33936eee5d65)
+
+Figure 3: Second inquiry to Chat GPT-4o to develop a testbench. The specified testbench is in the Challenge #15 folder.
+
+![C15-inquiry3](https://github.com/user-attachments/assets/21ce152e-8cf7-4e69-9c2e-42fe9b37e288)
+
+Figure 4: Third inquiry to Chat GPT-4o. Beginning the debug phase.
+
+![C15-inquiry4](https://github.com/user-attachments/assets/ebb6f6e5-bd26-47e7-bd53-947b18ce53b6)
+
+Figure 5: Fourth inquiry to Chat GPT-4o.
+
+![C-15-inquiry5](https://github.com/user-attachments/assets/2f89b0cb-e39c-4bb6-84c8-32126057abdd)
+
+![C-15-Result5](https://github.com/user-attachments/assets/d550109b-5c6b-43e4-a10b-7652114c8121)
+
+Figure 6: Fifth inquiry to Chat GPT-4o with result.
+
+![C-15-inquiry6](https://github.com/user-attachments/assets/e8b320fa-7ca3-415e-ae9a-4fa6aba660ed)
+
+Figure 7: Sixth inquiry to Chat GPT-4o.
+
+![C-15-inquiry7](https://github.com/user-attachments/assets/ca851ae9-e206-4f84-9788-1a6cedfc2d07)
+
+Figure 8: Seventh inquiry to Chat GPT-4o.
+
+![C-15-inquiry8](https://github.com/user-attachments/assets/3ac6e428-4674-4f71-b61a-dd5b360ee934)
+
+![C-15-Result8](https://github.com/user-attachments/assets/8873ce01-76a2-46f4-8aa7-e5b4b74a725f)
+
+Figure 9: Eighth inquiry to Chat GPT-4o with result.
+
+![C-15-inquiry9](https://github.com/user-attachments/assets/7830014e-08c7-4d39-bec2-45c21bc7a140)
+
+![C-15-Result9](https://github.com/user-attachments/assets/4fed63c3-1f0a-4c62-86f3-76886ee888eb)
+
+Figure 10: Ninth inquiry to Chat GPT-4o with result.
+
+![C-15-inquiry10a](https://github.com/user-attachments/assets/8e72592b-9e2e-4511-83be-183a970dda33)
+
+![C-15-inquiry10b](https://github.com/user-attachments/assets/7669651c-5ae9-42d3-846f-e9b17de097ce)
+
+Figure 11: Tenth inquiry to Chat GPT-4o.
+
+![C-15-inquiry11](https://github.com/user-attachments/assets/c596b7b1-7466-417e-8ff5-0967e686a35f)
+
+Figure 12: Eleventh inquiry to Chat GPT-4o.
