@@ -38,3 +38,46 @@ Figure 3: Benchmark results of specific hardware accelerated components.
 One of the main issues with testing the new design iteration was that when testing the alphanumeric portion of the software in a testcase -- in which I set the test bits to represent "AB", it would recognize them as K9. This was fixed since in aphanumeric mode a QR code is done in a single 11-bit value using: value = 45 * first_char_index + second_char_index. 
 
 ## LLM Inquiry Log
+![C21-Inquiry-1a](https://github.com/user-attachments/assets/a3a29fe0-8abc-43f6-a980-d2bb5edae492)
+
+![C21-Inquiry-1b](https://github.com/user-attachments/assets/3291a185-d946-42a1-a796-b20259e13852)
+
+![C21-Inquiry-1c](https://github.com/user-attachments/assets/5cb2f880-d916-4c17-82ce-aa766e51f00b)
+
+Figure 4: First LLM inquiry in regards to Challenge #21.
+
+![C21-Inquiry-2a](https://github.com/user-attachments/assets/48744472-9d29-4d3f-b331-853265df4d84)
+
+![C21-Inquiry-2b](https://github.com/user-attachments/assets/6531c84f-cd15-4dba-be86-278e4e47fb11)
+
+Figure 5: Second LLM inquiry in regards to Challenge #21.
+
+![C21-Inquiry-3a](https://github.com/user-attachments/assets/e49b62f0-a84e-488f-bb2a-4867ee1a47c0)
+
+![C21-Inquiry-3b](https://github.com/user-attachments/assets/3ce9135f-4233-4148-8dd0-d29f91deb3ed)
+
+Figure 6: Third LLM inquiry in regards to Challenge #21.
+
+![C21-Inquiry-4a](https://github.com/user-attachments/assets/ea2d6368-cb11-4cc6-9652-dbd44b97308b)
+
+![C21-Inquiry-4b](https://github.com/user-attachments/assets/4565f28b-be04-442f-9e75-6d41351e1367)
+
+Figure 7: Fourth LLM inquiry in regards to Challenge #21.
+
+![C21-Inquiry-5a](https://github.com/user-attachments/assets/2d7b9753-a6c3-4993-a29a-ed78c0fc4103)
+
+![C21-Inquiry-5b](https://github.com/user-attachments/assets/b3adca06-fe44-483d-9287-e17ac6481c21)
+
+Figure 8: Fifth LLM inquiry in regards to Challenge #21.
+
+![C21-Inquiry-6a](https://github.com/user-attachments/assets/ebd68551-6b6e-4663-8440-9ee0ff0bf307)
+
+![C21-Inquiry-6b](https://github.com/user-attachments/assets/e453cd72-7833-442a-896d-83c7cfcc519e)
+
+Figure 9: Sixth LLM inquiry in regards to Challenge #21.
+
+
+
+
+
+
