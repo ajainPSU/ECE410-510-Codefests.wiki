@@ -52,3 +52,91 @@ Some observations made were:
 * Latency remains high due to cocotb’s software-RTL interaction and bit-serial operation emulation, and is probably not reflective of hardware performance.
 
 ## LLM Inquiries
+The following are the LLM inquiries made to get setup for the cocotb test. Files that were uploaded were from previous iterations (Challenges 18-23) in their respective directories.
+
+![Inquiry1](https://github.com/user-attachments/assets/fe465374-99f6-4f39-9633-a0f07c9a5922)
+
+![Inquiry1B](https://github.com/user-attachments/assets/a3da125d-5209-4106-8d0a-7ce2174f0ab6)
+
+![Inquiry1C](https://github.com/user-attachments/assets/dba674ac-c4a4-417b-8518-c955b3df14ae)
+
+Figure 3: First LLM inquiry, figuring out if GPT could help support developing a cocotb SPI test.
+
+![Inquiry2](https://github.com/user-attachments/assets/1fe5c98f-541f-41bd-a5a9-de86ca1a0250)
+
+![Inquiry2B](https://github.com/user-attachments/assets/b2b9fbad-e306-4d5a-b48d-1e658527c51a)
+
+![Inquiry2C](https://github.com/user-attachments/assets/e05dc445-071f-4b44-9641-9a807947febd)
+
+Figure 4: Second LLM inquiry, determining if provided  project source files can be used.
+
+![Inquiry3](https://github.com/user-attachments/assets/6546d9fa-408a-45f1-aafd-e3e204219e8b)
+
+![Inquiry3B](https://github.com/user-attachments/assets/ded1772f-2703-41aa-a24e-9b85b0939b4e)
+
+Figure 5: Third LLM inquiry, further delving into creating a framework for the cocotb test.
+
+![Inquiry4](https://github.com/user-attachments/assets/f67d57d2-6204-48c5-b1f6-43fe4d29c75b)
+
+![Inquiry4B](https://github.com/user-attachments/assets/8a11320c-2474-4e48-b45f-f8ff3b2e06c5)
+
+![Inquiry4C](https://github.com/user-attachments/assets/cb78ef97-4798-4a9c-ab9c-4aca5dbb8b80)
+
+![Inquiry4D](https://github.com/user-attachments/assets/49caebb8-2b1b-437e-8d0a-0282894a5581)
+
+Figure 6: Fourth LLM inquiry, seeing how a wrapper for python functions offloaded to hardware can be wrapped for a HW/SW codesign test.
+
+![Inquiry5](https://github.com/user-attachments/assets/cacd4ac0-7502-47b2-adb2-8e68ad168e7e)
+
+![Inquiry5B](https://github.com/user-attachments/assets/0ce5ce06-b0b7-4c75-b5fc-52cf07b8d545)
+
+![Inquiry5C](https://github.com/user-attachments/assets/65c96c23-ed6e-4512-bc23-3f324f2d5303)
+
+![Inquiry5D](https://github.com/user-attachments/assets/c9d3bad3-98a6-417c-a232-42dde8aa42d0)
+
+![Inquiry5E](https://github.com/user-attachments/assets/c7575d61-befb-4997-8e11-8b44391aacb9)
+
+![Inquiry5F](https://github.com/user-attachments/assets/d1233381-b949-4f4c-8984-4d9fd63e6342)
+
+![Inquiry5G](https://github.com/user-attachments/assets/fda7ebaa-7b7d-452b-adb2-3817fa5d3022)
+
+Figure 7: Fifth LLM inquiry, developing the wrapper functions for the python functions, as well as the testbench.
+
+![Inquiry6](https://github.com/user-attachments/assets/8d5b15b6-3c79-4ca1-b353-d3d8d0407fa2)
+
+![Inquiry6B](https://github.com/user-attachments/assets/9b5a1ca9-9fe7-440b-8f5f-ee496f81d607)
+
+![Inquiry6C](https://github.com/user-attachments/assets/793132a5-9eea-4d8e-b883-725baeab249a)
+
+Figure 8: Sixth LLM inquiry, getting an example of how to test in a full SPI framework.
+
+![Inquiry7](https://github.com/user-attachments/assets/64278acc-bef5-4205-9e35-a2419256d347)
+
+![Inquiry7B](https://github.com/user-attachments/assets/646d61c6-ea68-4ce9-b46e-d854da9b4a12)
+
+![Inquiry7C](https://github.com/user-attachments/assets/74e90780-cb21-4be3-9945-73225aa6cf90)
+
+![Inquiry7D](https://github.com/user-attachments/assets/383686bc-8958-47fc-94c9-8e40a329acf9)
+
+![Inquiry7E](https://github.com/user-attachments/assets/b9d5672e-6d16-4c94-9dee-bd731556b5de)
+
+Figure 9: Seventh LLM inquiry to get a framework of how to get the hardware portion setup for a combined test.
+
+![Inquiry8](https://github.com/user-attachments/assets/d97f111e-c234-4dfd-bab1-7880089df86e)
+
+![Inquiry8B](https://github.com/user-attachments/assets/4a085046-3d6c-400d-aba9-d77203078c28)
+
+![Inquiry8C](https://github.com/user-attachments/assets/22cd42c9-3332-4081-a8c7-af316b89c1d7)
+
+Figure 10: Eighth LLM inquiry to get a example/vibe coded verilog file for the SPI top testing module.
+
+![Inquiry9](https://github.com/user-attachments/assets/ba546c66-ff1f-4709-872b-23e42297750d)
+
+![Inquiry9B](https://github.com/user-attachments/assets/091f4be0-724d-42ea-b039-d6eaeaf71e6b)
+
+Figure 11: Ninth LLM inquiry to show an example cocotb testbench.
+
+![Inquiry10](https://github.com/user-attachments/assets/92cb3c74-4cc4-4b7e-8310-664f1a6766eb)
+
+Figure 12: Tenth LLM inquiry to show example makefile for testing.
+
