@@ -81,6 +81,9 @@ Estimated Transistor Count = 81518 × 6 ≈ 489,108
 * Throughput:
 Throughput would be (1 byte/4 cycles) x Max Clock Frequency which is: (1 / 4) x (75.49 MHz) = 18.8725 MB/s
 
+However if we were under the assumption of 1 symbol (8 bits) per clock cycle then throughput would be:
+8 bits × 1 × 75.5e6 = 604 Mbps = 75.5 MB/s.
+
 ## Comparison between Iteration 1 and Iteration 2
 * Maximum Clock Frequency:
 Iteration 1: 57.23 MHz
@@ -89,8 +92,8 @@ Iteration 2: 75.49 MHz
 Iteration 2 has a larger clock frequency by a difference of 18.26 MHz
 
 * Throughput:
-Iteration 1: 14.3 MB/s
-Iteration 2: 18.8725 MB/s
+Iteration 1: 14.3 MB/s (114.46 Mbps)
+Iteration 2: 18.8725 MB/s (604 Mbps)
 
 Iteration 2 has more throughput by 4.5725 MB/s
 
